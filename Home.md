@@ -1,4 +1,4 @@
-- Les annotations sont des décorateurs appliqués aux constructions Java, telles que les classes, les méthodes ou les champs, qui associent les métadonnées à la construction. 
+- **Les annotations** : sont des décorateurs appliqués aux constructions Java, telles que les classes, les méthodes ou les champs, qui associent les métadonnées à la construction. 
 Ces décorateurs sont bénins et n'exécutent aucun code en eux-mêmes, mais peuvent être utilisés par les structures d'exécution ou le compilateur pour effectuer certaines actions.
 
  La création d'une annotation nécessite deux éléments d'information: (1) une stratégie de rétention et (2) une 
@@ -7,5 +7,6 @@ Ces décorateurs sont bénins et n'exécutent aucun code en eux-mêmes, mais peu
  peut être appliquée. Par exemple, certaines annotations peuvent être valides uniquement pour les méthodes, tandis 
  que d'autres peuvent être valides pour les classes et les champs.
 
-
+- **les intercepteurs** : 
+Un intercepteur est un greffon qui permet d’exécuter une méthode autour d’une autre… Plus clairement, il va ‘intercepter’ l’appel à la méthode cible afin d’effectuer des traitement en amont, en aval ou autour de celle-ci. De ce fait il est possible d’effectuer des vérifications avant d’appeler une méthode (pour vérifier les droits de l’appelant ou initialiser un contexte spécifique par exemple), après un appel (pour clôturer une session ou effectuer une transformation sur l’objet retourné), ou bien autour de l’appel. Cette dernière solution est la plus flexible, donnant la possibilité de faire appel ou non à la méthode cible ainsi que de maîtriser totalement le contexte d’appel.
 
