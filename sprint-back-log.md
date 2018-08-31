@@ -1,1 +1,1 @@
-![sbl](https://drive.google.com/file/d/1b9PR7NVpQTmcJNpXe2MFhanjn0KvW-uK/view?usp=sharing)
+https://drive.google.com/file/d/1b9PR7NVpQTmcJNpXe2MFhanjn0KvW-uK/view?usp=sharing
