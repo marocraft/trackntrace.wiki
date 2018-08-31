@@ -39,7 +39,7 @@ Benchmark:
 
 -Comparé à Java Util Logging, Logback ou Log4j 2.x effacent les problèmes de performances. L'enregistreur synchrone d'Apache Log4J est environ 25% plus rapide que l'enregistreur synchrone de Logback, ce qui lui confère un léger avantage. 
 
--l’ API Stack Walking  , fournit une API standard et efficace pour la marche par pile (surprise!) Qui permet de filtrer et d’accéder facilement aux informations contenues dans les traces de pile.
+-l’ API Stack Walking (Java 9) , fournit une API standard et efficace pour la marche par pile (surprise!) Qui permet de filtrer et d’accéder facilement aux informations contenues dans les traces de pile.
 
 Lien Interessant:https://dzone.com/articles/whos-calling-me-an-overview-of-stack-walking-api-i
 
