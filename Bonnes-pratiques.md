@@ -1,0 +1,1 @@
+- Il faut toujours pousser à la fin de chaque journée mêmes si on n'a pas fait des moifications
